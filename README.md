@@ -6,6 +6,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-khemssharma-blue?style=flat&logo=linkedin)](https://linkedin.com/in/khemssharma)
 [![Portfolio](https://img.shields.io/badge/Portfolio-khemssharma.github.io-7a49a5?style=flat&logo=github)](https://khemssharma.github.io)
 [![LeetCode](https://img.shields.io/badge/LeetCode-khemssharma-orange?style=flat&logo=leetcode)](https://leetcode.com/u/khemssharma)
+[![Discord](https://img.shields.io/badge/Discord-Ayush%20Sharma-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/1123608969424936960)
 
 </div>
 
